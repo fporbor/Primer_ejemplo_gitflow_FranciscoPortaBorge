@@ -1,0 +1,24 @@
+{
+  "name": "primer_ejemplo_gitflow_franciscoportaborge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fporbor/Primer_ejemplo_gitflow_FranciscoPortaBorge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fporbor/Primer_ejemplo_gitflow_FranciscoPortaBorge/issues"
+  },
+  "homepage": "https://github.com/fporbor/Primer_ejemplo_gitflow_FranciscoPortaBorge#readme",
+  "dependencies": {
+    "mongoose": "^8.19.2"
+  }
+}
+
